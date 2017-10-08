@@ -1,0 +1,9 @@
+- [ ] Architecture
+  - [ ] Development
+  - [ ] Deployment
+- [ ] Design
+- [ ] Develop
+- [ ] Testing
+- [ ] Apply PWA concepts
+- [ ] Performance auditing
+- [ ] Release
